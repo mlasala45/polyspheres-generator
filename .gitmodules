@@ -1,0 +1,9 @@
+[submodule "library-rs"]
+	path = library-rs
+	url = https://github.com/mlasala45/polyspheres-generator-library-rs
+[submodule "visualizer-react"]
+	path = visualizer-react
+	url = https://github.com/mlasala45/polyspheres-frontend-react
+[submodule "server-asp"]
+	path = server-asp
+	url = https://github.com/mlasala45/PolyspheresGeneratorServer
